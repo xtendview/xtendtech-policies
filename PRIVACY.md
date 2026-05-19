@@ -59,6 +59,3 @@ changes constitutes acceptance of the revised policy.
 If you have questions about this Privacy Policy, please contact XtendTech at:
 
 **Email:** _xtendview@gmail.com_
-
-(Replace this placeholder with your real contact email before publishing the
-policy URL on Google Play.)
