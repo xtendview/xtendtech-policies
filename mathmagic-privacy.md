@@ -58,4 +58,4 @@ If this policy changes, the updated version will be posted at this same page wit
 
 ## 7. Contact Us
 
-If you have questions about this privacy policy, contact: **[YOUR CONTACT EMAIL HERE]**
+If you have questions about this privacy policy, contact: **xtendviewapps@gmail.com**
