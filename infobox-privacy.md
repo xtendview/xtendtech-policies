@@ -90,5 +90,5 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 If you have any questions, suggestions, or concerns regarding this Privacy Policy or InfoBox's privacy practices, please contact us at:
 
 * **Developer:** AskoTechLabs  
-* **Email:** askotechlabs@gmail.com  
+* **Email:** contactus@askotechlabs.com  
 
